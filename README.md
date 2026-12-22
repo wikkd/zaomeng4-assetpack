@@ -3,7 +3,7 @@
 本仓库存放《造梦西游4》Godot 重制项目的**优化后素材包**，仅本地学习用，不分发。
 
 - 代码仓库（Gitee）：<https://gitee.com/hou-xiangling/zaomeng4>（README 顶部「素材包（其他开发者必读）」有下载说明）
-- 素材包对应分支：`assets/diskopt-modern` @ `7b660001`（已推送到 Gitee）
+- 素材包对应分支：`assets/diskopt-modern` @ `7b660001`（已并入 Gitee main `dbf46005`）
 
 ## 当前素材包
 
