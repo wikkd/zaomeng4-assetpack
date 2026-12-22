@@ -1,0 +1,28 @@
+造梦西游4 素材包 校验卡
+==========================================
+编号 (pack number): 01
+pack id: ZC4-ASSET-20261222-01
+生成日期: 2026-12-22
+来源: branch assets/diskopt-modern @ 7b660001aa9814d90008c34d30eedbb24033f614
+
+压缩包: ZC4-ASSET-20261222-01.zip
+  bytes : 870294240
+  SHA-256: 95ac2ad57080e1fe8d16ad6267bffd4da605eeea4fc2348f590e2ba4feed5309
+
+SHA256SUMS.txt (21622 个素材文件) SHA-256: b5b6b5cb518f99dce8041e2321079cec7c6718138690ace4ee661fd94d8c66c2
+素材文件数: 21622 ，未压缩 946895193 bytes (903 MiB)
+压缩包条目数: 21626
+
+验证命令:
+  python -I verify_assetpack.py ZC4-ASSET-20261222-01.zip
+  -> verify-zip: files=21626 sums=21622 checked=21622 missing=0 bad=0
+  python -I verify_assetpack.py ZC4-ASSET-20261222-01.zip --extract <目录>
+  -> verify-zip ... + verify-tree: sums=21622 have=21625 missing=0 bad=0 extra=0
+  Windows 本体哈希: certutil -hashfile ZC4-ASSET-20261222-01.zip SHA256
+
+已实测(2026-12-22):
+- Get-FileHash 与 .sha256 一致
+- zip 逐文件校验: 21622/21622 通过
+- 解压后 verify-tree: 0 missing / 0 bad / 0 extra
+- 解压出的目录补 tools 后 asset_build.py check: OK
+  (map symbols=1785, pages=2500, sheets=313, man=415, map_dragon=20, shapes=657)

@@ -1,0 +1,18 @@
+{
+ "pack_id": "ZC4-ASSET-20261222-01",
+ "pack_number": "01",
+ "created": "2026-12-22",
+ "branch": "assets/diskopt-modern",
+ "commit": "7b660001aa9814d90008c34d30eedbb24033f614",
+ "assets_files": 21622,
+ "assets_bytes": 946895193,
+ "assets_mib": 903.0,
+ "archive_entries": 21626,
+ "sha256sums_sha256": "b5b6b5cb518f99dce8041e2321079cec7c6718138690ace4ee661fd94d8c66c2",
+ "contents": "WebP q90 atlas pages (3793) + EDSR x4 -> 50x50 SR icons (2637) + all other assets",
+ "archive": {
+  "name": "ZC4-ASSET-20261222-01.zip",
+  "bytes": 870294240,
+  "sha256": "95ac2ad57080e1fe8d16ad6267bffd4da605eeea4fc2348f590e2ba4feed5309"
+ }
+}
